@@ -14,6 +14,14 @@ filters:
 callout-appearance: simple
 editor_options: 
   chunk_output_type: console
+pagetitle: "Probabilistic forecast combinations"
+date: 2025-04-01
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "ACEFA Launch"
+  event-place: "Melbourne, Australia"
+slides-hub:
+  slug: acefa-launch
 ---
 
 ```{r}
