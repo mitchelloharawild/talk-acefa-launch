@@ -20,7 +20,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "ACEFA Launch"
   event-place: "Melbourne, Australia"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: acefa-launch
 ---
 
